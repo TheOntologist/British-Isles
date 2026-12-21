@@ -1,0 +1,451 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ontologies/BritishIsles#"
+     xml:base="http://www.semanticweb.org/ontologies/BritishIsles"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:BritishIsles="http://www.semanticweb.org/ontologies/BritishIsles#"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ontologies/BritishIsles">
+        <rdfs:label>The British Isles</rdfs:label>
+        <dc:creator>Robert Stevens</dc:creator>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">is surrounded by</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty2"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">flows into</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty12"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty11 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty11">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">flows through</rdfs:label>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty12 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty12">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">has flow from</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty13 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty13">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">contains flow</rdfs:label>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty11"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty14 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty14">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">is contained in</rdfs:label>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class10"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty15 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty15">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">contains</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty2 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty2">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">surrounds</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty3 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty3">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">is member of</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class3"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty4"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty3"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty4 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty4">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">has member</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">is occupied by</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty6"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty6 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty6">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">occupies</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">is part of</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty8"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty8 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty8">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">has part</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty9 -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty9">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">is next to</rdfs:label>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class1 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Island</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class10 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class10">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lake</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty14"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class11 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class11">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">River</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty11"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class12 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class12">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Estuary</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class2 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class2">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sea</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty12"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class9"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class3 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class3">
+        <rdfs:label>Archipelago</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty4"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class4 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class4">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Domain Entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class5 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class5">
+        <rdfs:label>Socio-Political Construct</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class6 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class6">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Country</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class7"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class7 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class7">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">County</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class6"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class8 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class8">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Body of Water</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class9 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class9">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ocean</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Individual1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual1">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Great Britain</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#bum -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#bum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class10"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class12"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class2"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class9"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class3"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 3.2.3.1787) http://owlapi.sourceforge.net -->
+
