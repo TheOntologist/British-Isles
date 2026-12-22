@@ -1,0 +1,56 @@
+I read the whole file by hand and didn't run a reasoner, so treat the satisfiability points as my reading of it. The file is a small, mostly sound skeleton of British Isles geography. Its main problems are leftover test data, a few domain and range axioms that are too strict, and one choice that mixes political and physical "part of" under a single property.
+
+## What it contains
+
+- **9 top-level and leaf classes under `Domain Entity`:**
+  - Island, Archipelago, Body of Water (Sea, Ocean, Lake, River, Estuary), and Socio-Political Construct (Country, County).
+  - Island, Archipelago, Socio-Political Construct and Body of Water are disjoint from each other.
+  - The five water types are disjoint from each other, and so are Country and County.
+- **15 object properties, set up as inverse pairs:** surrounds, flows into and through, contains, member of, occupies, part of, and is next to.
+- **2 individuals.**
+
+## What works well
+
+- **Islands are kept apart from the political units on them.** Island and Socio-Political Construct are disjoint, and "is occupied by" links them. So the Isle of Wight as land and the Isle of Wight as a county have to be two separate individuals. That's the right call.
+- **The two property chains do what they're meant to:**
+  - is member of ∘ is part of → is member of: an island in a sub-archipelago is also a member of the larger archipelago.
+  - is occupied by ∘ is part of → is occupied by: an island occupied by a county is also occupied by that county's country.
+  - Both chains have the allowed `R ∘ S ⊑ R` shape, so they're fine in OWL 2 DL.
+- **"Is part of" is transitive and "is next to" is symmetric**, which is right for both.
+
+## Problems, most important first
+
+1. **Leftover test data.** The individual `#bum` has no label and is typed as a River. It looks like a test entity and should be deleted. `Great Britain` has a label but no type, so a reasoner learns nothing about it. Assert it as an Island.
+
+2. **Domains that are too strict and can cause unsatisfiability.** In OWL, a domain or range makes the reasoner infer a type; it doesn't block bad data. Together with the disjointness axioms, that turns ordinary facts into contradictions:
+   - **"Flows into" has domain River.** If you say a lake drains into a river, the lake gets inferred as a River. Lake and River are disjoint, so the ontology becomes inconsistent. Widening the domain to Body of Water fixes this.
+   - **"Is occupied by" and "is member of" have domain Island.** Saying an archipelago is occupied by a country, or that one archipelago is a member of another, would make an Archipelago also an Island, which is a contradiction. If that's deliberate, write it down in a comment. If not, use Domain Entity or a union of classes.
+
+3. **One "is part of" for both physical and political parts.** The occupancy chain applies to every use of "is part of":
+   - **Water:** Estuary ⊑ ∃is part of.River, Sea ⊑ ∃is part of.Ocean.
+   - **Politics:** County ⊑ ∃is part of.Country.
+   - **The risk:** if someone asserts that a county is part of an island, the chain infers that the island is occupied by itself. The island then becomes a Socio-Political Construct, which clashes with the disjointness.
+   - **Fix:** split the property into geographic part-of and administrative part-of, and use only the administrative one in the chain.
+
+4. **Inverse pairs are incomplete or unused:**
+   - **"Is contained in" (Lake → Island)** has a matching "contains" property, but the two are never declared inverses.
+   - **"Contains", "is next to" and "has part"** appear in no axioms.
+
+5. **A redundant restriction.** River ⊑ ∃flows through.(Island ⊓ ∃is occupied by.Socio-Political Construct) repeats something already true. Every Island already has that occupancy restriction, so ∃flows through.Island says the same thing.
+
+6. **Modelling choices worth a second look:**
+   - **Estuary ⊑ ∃is part of.River.** An estuary is just as much part of the sea, and that's often how people treat it. Pick one and record the reason.
+   - **"Country" means two things.** It covers both the UK and England. That works with is part of, but say so explicitly. Otherwise someone may add a Sovereign State class later and duplicate it.
+   - **Ireland is a problem:** the island is shared by two countries, and counties sit on both sides of the border. The occupancy chain handles that, but there are no individuals here to test it.
+   - **Lakes only on islands.** Lake ⊑ ∃is contained in.Island is fine for the British Isles, but it's a scoping assumption worth writing down.
+
+7. **Annotations and housekeeping:**
+   - **Mixed label styles.** Some labels have `xsd:string` and others are plain literals (Archipelago, Socio-Political Construct, the ontology's own label). None has a language tag; use `@en` everywhere.
+   - **No definitions.** No class has an `rdfs:comment` or definition, which matters most for "Domain Entity" and "Socio-Political Construct".
+   - **`dc:creator` is never declared as an annotation property.** A strict OWL 2 DL profile check will flag this.
+   - **No version information.** There's no `owl:versionIRI`, `owl:versionInfo` or licence. The file was written by OWL API 3.2.3, which dates from around 2011.
+   - **Opaque IRIs.** The IRIs are numbered (Class1, ObjectProperty7) and the readable names live in the labels. That's a valid style, but the numbers don't follow the order classes were created in, and they'll confuse anyone reading the raw RDF.
+
+8. **Few individuals for testing.** There's no British Isles archipelago, no Ireland, no seas, countries or counties. So you can't yet check that the chains, transitivity and disjointness infer the right things. Ten or so individuals would test it: GB, Ireland, the British Isles, the UK, England, a county, the Irish Sea, the Atlantic and the Thames.
+
+I can make a corrected version that fixes items 1–4 and adds those test individuals, and then check it for consistency.

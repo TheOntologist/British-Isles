@@ -1,0 +1,993 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#"
+     xml:base="http://www.semanticweb.org/ontologies/BritishIslesDefinitions"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:BritishIsles="http://www.semanticweb.org/ontologies/BritishIsles#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions">
+        <rdfs:label>British Isles Defined Classes</rdfs:label>
+        <owl:imports rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles"/>
+        <owl:imports rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles-individuals"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class1 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class1">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lake Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class10"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class2 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class2">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">River Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class3 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class3">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hampshire Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Individual60"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class4 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class4">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hampshire River</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty11"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <owl:Class>
+                                        <owl:oneOf rdf:parseType="Collection">
+                                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual1"/>
+                                        </owl:oneOf>
+                                    </owl:Class>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Individual60"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class5 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class5">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">River Thames System</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Individual447"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual1"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual10"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual100"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual101"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual102"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual103"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual104"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual105"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual106"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual107"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual108"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual109"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual11"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual110"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual111"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual112"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual113"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual114"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual115"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual116"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual117"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual118"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual119"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual12"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual120"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual121"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual122"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual123"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual124"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual125"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual126"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual127"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual128"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual129"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual13"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual130"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual131"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual132"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual133"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual134"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual135"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual136"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual137"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual138"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual139"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual14"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual140"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual141"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual142"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual143"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual144"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual145"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual146"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual147"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual148"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual149"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual15"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual150"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual151"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual152"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual153"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual154"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual155"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual156"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual157"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual158"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual159"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual16"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual160"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual161"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual162"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual163"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual164"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual165"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual166"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual167"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual168"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual169"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual17"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual170"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual171"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual172"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual173"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual174"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual175"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual176"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual177"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual178"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual179"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual18"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual180"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual181"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual182"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual183"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual184"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual185"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual186"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual187"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual188"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual189"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual19"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual190"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual191"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual192"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual193"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual194"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual195"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual196"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual197"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual198"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual199"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual2"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual20"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual200"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual201"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual202"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual203"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual204"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual205"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual206"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual207"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual208"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual209"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual21"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual210"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual211"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual212"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual213"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual214"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual215"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual216"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual217"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual218"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual219"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual22"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual220"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual221"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual222"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual223"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual224"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual225"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual226"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual227"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual228"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual229"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual23"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual230"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual231"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual232"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual233"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual234"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual235"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual236"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual237"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual238"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual239"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual24"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual240"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual241"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual242"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual243"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual244"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual245"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual246"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual247"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual248"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual249"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual25"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual250"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual251"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual252"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual253"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual254"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual255"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual256"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual257"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual258"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual259"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual26"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual260"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual261"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual262"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual263"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual264"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual265"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual266"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual267"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual268"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual269"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual27"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual270"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual271"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual272"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual273"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual274"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual275"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual276"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual277"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual278"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual279"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual28"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual280"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual281"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual282"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual283"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual284"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual285"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual286"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual287"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual288"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual289"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual29"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual290"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual291"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual292"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual293"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual294"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual295"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual296"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual297"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual298"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual299"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual3"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual30"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual300"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual301"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual302"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual303"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual304"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual305"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual306"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual307"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual308"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual309"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual31"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual310"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual311"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual312"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual313"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual314"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual315"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual316"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual317"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual318"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual319"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual32"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual320"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual321"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual322"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual323"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual324"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual325"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual326"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual327"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual328"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual329"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual33"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual330"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual331"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual332"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual333"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual334"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual335"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual336"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual337"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual338"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual339"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual34"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual340"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual341"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual342"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual343"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual344"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual345"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual346"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual347"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual348"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual349"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual35"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual350"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual351"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual352"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual353"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual354"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual355"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual356"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual357"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual358"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual359"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual36"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual360"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual361"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual362"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual363"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual364"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual365"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual366"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual367"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual368"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual369"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual37"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual370"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual371"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual372"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual373"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual374"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual375"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual376"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual377"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual378"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual379"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual38"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual380"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual381"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual382"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual383"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual384"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual385"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual386"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual387"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual388"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual389"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual39"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual390"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual391"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual392"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual393"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual394"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual395"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual396"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual397"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual398"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual399"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual4"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual40"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual400"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual401"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual402"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual403"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual404"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual405"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual406"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual407"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual408"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual409"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual41"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual410"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual411"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual412"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual413"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual414"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual415"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual416"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual417"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual418"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual419"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual42"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual420"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual421"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual422"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual423"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual424"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual425"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual426"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual427"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual428"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual429"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual43"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual430"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual431"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual432"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual433"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual434"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual435"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual436"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual437"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual438"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual439"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual44"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual440"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual441"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual442"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual443"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual444"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual445"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual446"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual447"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual448"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual449"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual45"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual450"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual451"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual452"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual453"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual454"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual455"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual456"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual457"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual458"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual459"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual46"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual460"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual461"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual462"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual463"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual464"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual465"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual466"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual467"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual468"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual469"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual47"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual470"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual471"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual472"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual473"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual474"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual475"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual476"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual477"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual478"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual479"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual48"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual480"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual481"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual482"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual483"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual484"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual485"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual486"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual487"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual488"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual489"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual49"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual490"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual491"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual492"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual493"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual494"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual495"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual496"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual497"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual498"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual499"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual50"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual500"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual501"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual502"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual503"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual504"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual505"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual506"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual507"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual508"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual509"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual51"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual510"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual511"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual512"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual513"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual514"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual515"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual516"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual517"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual518"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual519"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual52"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual520"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual521"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual522"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual523"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual524"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual525"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual526"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual527"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual528"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual529"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual53"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual530"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual531"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual532"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual533"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual534"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual535"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual536"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual537"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual538"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual539"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual54"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual540"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual541"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual542"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual543"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual544"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual545"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual546"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual547"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual548"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual549"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual55"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual550"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual551"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual552"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual553"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual554"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual555"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual556"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual557"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual558"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual559"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual56"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual560"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual561"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual562"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual563"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual564"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual565"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual566"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual567"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual568"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual569"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual57"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual570"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual571"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual572"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual573"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual574"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual575"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual576"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual577"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual578"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual579"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual58"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual580"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual581"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual582"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual583"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual584"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual585"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual586"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual587"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual588"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual589"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual59"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual590"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual591"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual592"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual593"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual594"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual595"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual596"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual597"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual598"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual599"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual6"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual60"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual600"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual601"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual602"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual603"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual604"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual605"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual606"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual607"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual608"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual609"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual61"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual610"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual611"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual612"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual613"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual614"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual615"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual616"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual617"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual618"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual619"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual62"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual620"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual621"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual622"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual623"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual624"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual625"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual626"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual627"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual628"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual629"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual63"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual630"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual631"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual632"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual633"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual634"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual635"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual636"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual637"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual638"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual639"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual64"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual640"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual641"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual642"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual643"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual644"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual645"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual646"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual647"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual648"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual649"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual65"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual650"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual651"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual652"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual653"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual654"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual655"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual656"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual657"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual658"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual659"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual66"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual660"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual661"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual662"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual663"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual664"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual665"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual666"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual667"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual668"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual669"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual67"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual670"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual671"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual672"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual673"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual674"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual675"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual676"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual677"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual678"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual679"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual68"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual680"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual681"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual682"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual683"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual684"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual685"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual686"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual687"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual688"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual689"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual69"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual690"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual691"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual692"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual693"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual694"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual695"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual696"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual697"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual698"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual699"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual7"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual70"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual700"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual701"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual702"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual703"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual704"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual705"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual706"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual707"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual708"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual709"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual71"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual710"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual711"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual712"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual713"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual714"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual715"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual716"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual717"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual718"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual719"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual72"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual720"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual721"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual722"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual723"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual724"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual725"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual726"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual727"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual728"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual729"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual73"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual730"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual731"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual732"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual733"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual734"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual735"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual736"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual737"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual738"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual739"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual74"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual740"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual741"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual742"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual743"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual744"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual745"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual746"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual747"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual748"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual749"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual75"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual750"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual751"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual752"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual753"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual754"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual755"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual756"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual757"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual758"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual759"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual76"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual760"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual761"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual762"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual763"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual764"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual765"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual766"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual767"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual768"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual769"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual77"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual770"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual771"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual772"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual773"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual774"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual775"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual776"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual777"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual778"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual779"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual78"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual780"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual781"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual782"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual783"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual784"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual785"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual786"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual787"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual788"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual789"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual79"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual790"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual791"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual792"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual793"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual794"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual795"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual796"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual797"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual798"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual799"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual8"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual80"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual800"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual801"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual802"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual803"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual804"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual805"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual806"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual807"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual808"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual809"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual81"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual810"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual811"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual812"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual813"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual814"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual815"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual82"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual83"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual84"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual85"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual86"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual87"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual88"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual89"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual9"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual90"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual91"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual92"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual93"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual94"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual95"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual96"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual97"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual98"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Individual99"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#bum"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 3.2.3.1787) http://owlapi.sourceforge.net -->
+
