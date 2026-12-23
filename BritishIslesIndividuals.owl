@@ -129,6 +129,18 @@
     
 
 
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class14 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class15 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
+    
+
+
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class2 -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class2"/>
@@ -10903,7 +10915,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#180 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#180">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gruinard Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#151"/>
     </owl:NamedIndividual>
@@ -12414,7 +12426,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#191 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#191">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Torrisdale Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -12680,7 +12692,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#193 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#193">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scapa Flow</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -13648,7 +13660,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#200 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#200">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Wash</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#146"/>
     </owl:NamedIndividual>
@@ -13917,7 +13929,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#202 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#202">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wigtown Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14047,7 +14059,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#203 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#203">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Luce Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14178,7 +14190,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#204 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#204">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Morecambe Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14188,7 +14200,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#205 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#205">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liverpool Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14208,7 +14220,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#207 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#207">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Conwy Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14218,7 +14230,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#208 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#208">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cardigan Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14228,7 +14240,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#209 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#209">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tremadog Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#208"/>
     </owl:NamedIndividual>
@@ -14261,7 +14273,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#211 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#211">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carmarthen Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#210"/>
     </owl:NamedIndividual>
@@ -14271,7 +14283,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#212 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#212">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Swansea Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#210"/>
     </owl:NamedIndividual>
@@ -14281,7 +14293,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#213 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#213">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barnstaple or Bideford Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#210"/>
     </owl:NamedIndividual>
@@ -14291,7 +14303,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#214 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#214">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bridgwater Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#210"/>
     </owl:NamedIndividual>
@@ -14301,7 +14313,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#215 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#215">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Milford Haven Waterway</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14311,7 +14323,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#216 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#216">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">St Brides Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14321,7 +14333,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#217 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#217">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mount&#39;s Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#149"/>
     </owl:NamedIndividual>
@@ -14364,7 +14376,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#220 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#220">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bigbury Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#149"/>
     </owl:NamedIndividual>
@@ -14374,7 +14386,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#221 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#221">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lyme Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#149"/>
     </owl:NamedIndividual>
@@ -14384,7 +14396,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#222 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#222">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Poole Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#149"/>
     </owl:NamedIndividual>
@@ -14394,7 +14406,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#223 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#223">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Christchurch Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#149"/>
     </owl:NamedIndividual>
@@ -14424,7 +14436,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#226 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#226">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Portsmouth Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#224"/>
     </owl:NamedIndividual>
@@ -14434,7 +14446,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#227 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#227">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Langstone Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#224"/>
     </owl:NamedIndividual>
@@ -14444,7 +14456,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#228 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#228">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chichester Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#224"/>
     </owl:NamedIndividual>
@@ -14487,7 +14499,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#231 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#231">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dundrum Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14507,7 +14519,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#233 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#233">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dundalk Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14517,7 +14529,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#234 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#234">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dublin Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14537,7 +14549,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#236 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#236">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wexford Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#147"/>
     </owl:NamedIndividual>
@@ -14547,7 +14559,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#237 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#237">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Waterford Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14557,7 +14569,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#238 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#238">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bannow Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14567,7 +14579,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#239 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#239">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dungarvan Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14590,7 +14602,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#240 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#240">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Youghal Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14600,7 +14612,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#241 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#241">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cork Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14610,7 +14622,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#242 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#242">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clonakilty Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14620,7 +14632,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#243 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#243">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kinsale Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14630,7 +14642,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#244 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#244">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Courtmacsherry Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14640,7 +14652,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#245 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#245">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Roaringwater Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#148"/>
     </owl:NamedIndividual>
@@ -14650,7 +14662,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#246 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#246">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bantry Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14660,7 +14672,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#247 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#247">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kenmare Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14670,7 +14682,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#248 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#248">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ballinskelligs Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14680,7 +14692,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#249 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#249">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dingle Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14703,7 +14715,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#250 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#250">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Castlemaine Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#249"/>
     </owl:NamedIndividual>
@@ -14713,7 +14725,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#251 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#251">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tralee Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14723,7 +14735,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#252 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#252">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mal Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14733,7 +14745,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#253 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#253">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liscannor Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14743,7 +14755,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#254 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#254">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Galway Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14753,7 +14765,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#255 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#255">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kilkieran Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14763,7 +14775,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#256 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#256">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bertraghboy Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14773,7 +14785,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#257 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#257">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class15"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Killary Harbour</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14783,7 +14795,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#258 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#258">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clew Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14793,7 +14805,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#259 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#259">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blacksod Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14820,7 +14832,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#260 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#260">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Broadhaven Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14830,7 +14842,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#261 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#261">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Killala Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14840,7 +14852,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#262 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#262">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sligo Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14850,7 +14862,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#263 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#263">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Donegal Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14860,7 +14872,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#264 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#264">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gweebarra Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14870,7 +14882,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#265 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#265">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Loughros More Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14880,7 +14892,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#266 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#266">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sheephaven Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14890,7 +14902,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#267 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#267">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mulroy Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
@@ -14910,7 +14922,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#269 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#269">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Trawbreaga Bay</rdfs:label>
         <ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#145"/>
     </owl:NamedIndividual>
