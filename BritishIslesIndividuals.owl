@@ -8,7 +8,7 @@
      xmlns:BritishIsles="http://www.semanticweb.org/ontologies/BritishIsles#">
     <owl:Ontology rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The British Isles: individuals</rdfs:label>
-        <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Individuals for the BritishIsles ontology. Counties are the ceremonial counties of England, the historic counties of Wales and Scotland, and the traditional counties of Ireland. Straits, sounds and channels, for which the schema has no class, are typed Body of Water. Reservoirs are typed Lake.</rdfs:comment>
+        <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Individuals for the BritishIsles ontology. Counties are the ceremonial counties of England, the historic counties of Wales and Scotland, and the traditional counties of Ireland. Sounds are typed Strait or, where they are inlets, Sea Inlet. Scapa Flow, which fits no more specific class, is typed Body of Water. Reservoirs are typed Lake.</rdfs:comment>
         <owl:imports rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles"/>
     </owl:Ontology>
     
@@ -148,6 +148,12 @@
     
 
 
+    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class17 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
+    
+
+
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class2 -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class2"/>
@@ -175,12 +181,6 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class7 -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class7"/>
-    
-
-
-    <!-- http://www.semanticweb.org/ontologies/BritishIsles#Class8 -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
     
 
 
@@ -7827,6 +7827,16 @@
     
 
 
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#1583 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#1583">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class16"/>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sound of Arisaig</rdfs:label>
+        <BritishIsles:ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#162"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#159 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#159">
@@ -8004,7 +8014,7 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#173 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#173">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class14"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class16"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Plymouth Sound</rdfs:label>
         <BritishIsles:ObjectProperty7 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#161"/>
     </owl:NamedIndividual>
@@ -8630,8 +8640,13 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#228 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#228">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Solent</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#456"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#457"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#458"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#470"/>
     </owl:NamedIndividual>
     
 
@@ -8639,8 +8654,11 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#229 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#229">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Menai Strait</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#504"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#506"/>
     </owl:NamedIndividual>
     
 
@@ -8665,8 +8683,13 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#230 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#230">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">North Channel</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#271"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#284"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#521"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#522"/>
     </owl:NamedIndividual>
     
 
@@ -8674,8 +8697,13 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#231 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#231">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pentland Firth</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#330"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#363"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#364"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#365"/>
     </owl:NamedIndividual>
     
 
@@ -8683,7 +8711,6 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#232 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#232">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scapa Flow</rdfs:label>
     </owl:NamedIndividual>
     
@@ -8692,8 +8719,13 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#233 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#233">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Minch</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#272"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#277"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#328"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#332"/>
     </owl:NamedIndividual>
     
 
@@ -8701,8 +8733,22 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#234 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#234">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Little Minch</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#272"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#277"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#342"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#343"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#345"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#346"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#347"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#348"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#349"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#350"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#351"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#352"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#353"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#354"/>
     </owl:NamedIndividual>
     
 
@@ -8710,8 +8756,15 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#235 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#235">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sound of Harris</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#272"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#337"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#338"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#339"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#340"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#341"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#342"/>
     </owl:NamedIndividual>
     
 
@@ -8719,8 +8772,11 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#236 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#236">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sound of Barra</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#344"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#355"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#356"/>
     </owl:NamedIndividual>
     
 
@@ -8728,8 +8784,10 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#237 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#237">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sound of Mull</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#287"/>
     </owl:NamedIndividual>
     
 
@@ -8737,8 +8795,13 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#238 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#238">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sound of Jura</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#286"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#297"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#298"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#299"/>
     </owl:NamedIndividual>
     
 
@@ -8746,8 +8809,10 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#239 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#239">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sound of Islay</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#285"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#286"/>
     </owl:NamedIndividual>
     
 
@@ -8768,8 +8833,10 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#240 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#240">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sound of Sleat</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#277"/>
     </owl:NamedIndividual>
     
 
@@ -8777,8 +8844,11 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#241 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#241">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sound of Raasay</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#277"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#317"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#318"/>
     </owl:NamedIndividual>
     
 
@@ -8786,8 +8856,14 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#242 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#242">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inner Sound</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#277"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#317"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#318"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#319"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#320"/>
     </owl:NamedIndividual>
     
 
@@ -8795,8 +8871,10 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#243 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#243">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yell Sound</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#273"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#275"/>
     </owl:NamedIndividual>
     
 
@@ -8804,8 +8882,10 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#244 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#244">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bluemull Sound</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#274"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#275"/>
     </owl:NamedIndividual>
     
 
@@ -8813,8 +8893,10 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#245 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#245">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Swale</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#486"/>
     </owl:NamedIndividual>
     
 
@@ -8822,8 +8904,11 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#246 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#246">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">St George&#39;s Channel</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#271"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#510"/>
     </owl:NamedIndividual>
     
 
@@ -8831,8 +8916,10 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#247 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#247">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Achill Sound</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#271"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#581"/>
     </owl:NamedIndividual>
     
 
@@ -8840,8 +8927,10 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#248 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#248">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kilbrannan Sound</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#270"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#282"/>
     </owl:NamedIndividual>
     
 
@@ -8849,8 +8938,11 @@
     <!-- http://www.semanticweb.org/ontologies/BritishIslesIndividuals#249 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#249">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class17"/>
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tory Sound</rdfs:label>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#271"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#592"/>
+        <BritishIsles:ObjectProperty9 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#595"/>
     </owl:NamedIndividual>
     
 
@@ -9144,8 +9236,20 @@
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#20"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#21"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#22"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#228"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#229"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#23"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#230"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#231"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#233"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#237"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#238"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#24"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#240"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#242"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#245"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#246"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#248"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#25"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#26"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#27"/>
@@ -9267,6 +9371,8 @@
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#160"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#230"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#246"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#247"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#249"/>
     </owl:NamedIndividual>
     
 
@@ -9279,6 +9385,9 @@
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#139"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#157"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#162"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#233"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#234"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#235"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#81"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#93"/>
     </owl:NamedIndividual>
@@ -9294,6 +9403,7 @@
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#147"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#157"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#158"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#243"/>
     </owl:NamedIndividual>
     
 
@@ -9307,6 +9417,7 @@
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#147"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#157"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#158"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#244"/>
     </owl:NamedIndividual>
     
 
@@ -9320,6 +9431,8 @@
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#147"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#157"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#158"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#243"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#244"/>
     </owl:NamedIndividual>
     
 
@@ -9345,8 +9458,11 @@
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Skye</rdfs:label>
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#138"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#162"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#233"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#234"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#240"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#241"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#242"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#81"/>
     </owl:NamedIndividual>
     
@@ -10232,6 +10348,7 @@
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#139"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#157"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#234"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#235"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#81"/>
     </owl:NamedIndividual>
     
@@ -10258,6 +10375,7 @@
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#139"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#157"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#162"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#236"/>
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#81"/>
     </owl:NamedIndividual>
     
@@ -10964,7 +11082,6 @@
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#100"/>
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#147"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#158"/>
-        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#244"/>
     </owl:NamedIndividual>
     
 
@@ -13581,6 +13698,7 @@
         <BritishIsles:ObjectProperty5 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#111"/>
         <BritishIsles:ObjectProperty3 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#136"/>
         <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#157"/>
+        <BritishIsles:ObjectProperty1 rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#249"/>
     </owl:NamedIndividual>
     
 
@@ -19777,6 +19895,7 @@
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#1580"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#1581"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#1582"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#1583"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#159"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#16"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#160"/>
