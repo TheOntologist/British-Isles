@@ -200,14 +200,14 @@
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class4"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
@@ -242,8 +242,8 @@
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -254,8 +254,8 @@
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
@@ -307,7 +307,20 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty9"/>
-                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class2"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class9"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
@@ -319,6 +332,31 @@
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class15">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Harbour</rdfs:label>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class2"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class9"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty9"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
     </owl:Class>
     
 
@@ -349,6 +387,12 @@
                 <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class5"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
     </owl:Class>
     
 
@@ -360,14 +404,14 @@
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class8"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty12"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class9"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class9"/>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty12"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
