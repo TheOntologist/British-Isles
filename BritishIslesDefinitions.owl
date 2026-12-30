@@ -66,6 +66,101 @@
     
 
 
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class10 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class10">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English County</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class7"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#2"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class11 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class11">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scottish County</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class7"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#3"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class12 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class12">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Welsh County</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class7"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#4"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class13 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class13">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">republic of Ireland County</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class7"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#6"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class14 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class14">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Northern Ireland County</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class7"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#5"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class2 -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class2">
@@ -95,7 +190,7 @@
                     <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
-                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#29"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#26"/>
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
@@ -114,7 +209,7 @@
                     <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
-                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#29"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#26"/>
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
@@ -129,13 +224,22 @@
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">River Thames System</rdfs:label>
         <owl:equivalentClass>
             <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10"/>
-                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Individual447"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
+                <owl:unionOf rdf:parseType="Collection">
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#914"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                    <owl:Class>
+                        <owl:oneOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#914"/>
+                        </owl:oneOf>
+                    </owl:Class>
+                </owl:unionOf>
             </owl:Class>
         </owl:equivalentClass>
     </owl:Class>
@@ -152,21 +256,7 @@
                     <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
-                        <owl:someValuesFrom>
-                            <owl:Class>
-                                <owl:unionOf rdf:parseType="Collection">
-                                    <owl:Class>
-                                        <owl:oneOf rdf:parseType="Collection">
-                                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#2"/>
-                                        </owl:oneOf>
-                                    </owl:Class>
-                                    <owl:Restriction>
-                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
-                                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#2"/>
-                                    </owl:Restriction>
-                                </owl:unionOf>
-                            </owl:Class>
-                        </owl:someValuesFrom>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#2"/>
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
@@ -185,23 +275,56 @@
                     <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
-                        <owl:someValuesFrom>
-                            <owl:Class>
-                                <owl:unionOf rdf:parseType="Collection">
-                                    <owl:Class>
-                                        <owl:oneOf rdf:parseType="Collection">
-                                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#3"/>
-                                        </owl:oneOf>
-                                    </owl:Class>
-                                    <owl:Restriction>
-                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty7"/>
-                                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#3"/>
-                                    </owl:Restriction>
-                                </owl:unionOf>
-                            </owl:Class>
-                        </owl:someValuesFrom>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#3"/>
                     </owl:Restriction>
                 </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class8 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class8">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hampshire adjacent County</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class7"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty9"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#26"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class9 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class9">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">River Severn System</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty10"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#1007"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                    <owl:Class>
+                        <owl:oneOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#1007"/>
+                        </owl:oneOf>
+                    </owl:Class>
+                </owl:unionOf>
             </owl:Class>
         </owl:equivalentClass>
     </owl:Class>
