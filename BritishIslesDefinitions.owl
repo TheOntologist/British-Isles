@@ -161,6 +161,108 @@
     
 
 
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class15 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class15">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Irish republic Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#6"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class16 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class16">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Welsh Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#4"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class17 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class17">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Northern Irish Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#5"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class18 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class18">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isle of Man Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#133"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class19 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class19">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Channel Islands Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty5"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:oneOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#135"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#134"/>
+                                </owl:oneOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class2 -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class2">
@@ -172,6 +274,25 @@
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1"/>
                         <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#Class11"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class20 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BritishIslesDefinitions#Class20">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bristol Channel Island</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BritishIsles#Class1"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BritishIsles#ObjectProperty1"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/BritishIslesIndividuals#200"/>
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
